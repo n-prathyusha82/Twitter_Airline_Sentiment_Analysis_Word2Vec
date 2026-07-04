@@ -1,0 +1,5 @@
+desktop.ini
+env/
+__pycache__/
+.vscode/
+.ipynb_checkpoints/
