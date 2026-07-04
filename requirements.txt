@@ -1,0 +1,7 @@
+streamlit
+tensorflow
+gensim
+numpy
+pandas
+scikit-learn
+nltk 
